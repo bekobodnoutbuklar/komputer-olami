@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#080b14" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f4f6fc" media="(prefers-color-scheme: light)">
+
+  <title>Texnika Olami — Kompyuter va smartfon qurilmalari</title>
+  <meta name="description" content="Kompyuter va smartfon ichida nima bor? Protsessor, xotira, kamera va boshqa qurilmalar haqida sodda tilda ma'lumot, taqqoslash jadvali va interaktiv test.">
+  <meta name="keywords" content="texnika, kompyuter, smartfon, protsessor, xotira, RAM, SSD, SoC, informatika, test">
+  <meta name="author" content="Texnika Olami">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://texnika-olami.vercel.app/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Texnika Olami">
+  <meta property="og:locale" content="uz_UZ">
+  <meta property="og:title" content="Texnika Olami — Kompyuter va smartfon qurilmalari">
+  <meta property="og:description" content="Protsessor, xotira, kamera va boshqa qurilmalar haqida sodda tilda ma'lumot, taqqoslash jadvali va interaktiv test.">
+  <meta property="og:url" content="https://texnika-olami.vercel.app/">
+  <meta property="og:image" content="https://texnika-olami.vercel.app/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Texnika Olami — o'quv loyihasi">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Texnika Olami — Kompyuter va smartfon qurilmalari">
+  <meta name="twitter:description" content="Qurilmalar, taqqoslash va interaktiv test — bir sahifada.">
+  <meta name="twitter:image" content="https://texnika-olami.vercel.app/assets/og-image.png">
+
+  <!-- Icons va manifest -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Shriftlar -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOccupationalProgram",
+    "name": "Texnika Olami — Kompyuter va smartfon qurilmalari",
+    "description": "Kompyuter va smartfon qurilmalari haqida interaktiv o'quv veb-sayti.",
+    "inLanguage": "uz",
+    "educationalLevel": "Beginner",
+    "provider": { "@type": "Organization", "name": "Texnika Olami" },
+    "url": "https://texnika-olami.vercel.app/"
+  }
+  </script>
+</head>
+<body>
+
+  <a href="#home" class="skip-link">Asosiy mazmunga o'tish</a>
+
+  <!-- O'qish jarayoni chizig'i -->
+  <div class="progress" id="progress"></div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo">
+        <span class="logo__mark">⚙</span>
+        <span class="logo__text">Texnika<strong>Olami</strong></span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#home" class="nav__link is-active">Bosh sahifa</a>
+        <a href="#kompyuter" class="nav__link">Kompyuter</a>
+        <a href="#telefon" class="nav__link">Smartfon</a>
+        <a href="#taqqoslash" class="nav__link">Taqqoslash</a>
+        <a href="#test" class="nav__link">Test</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Kunduzgi/tungi rejim" title="Rejimni almashtirish">
+          <span id="themeIcon">🌙</span>
+        </button>
+        <button class="icon-btn burger" id="burger" aria-label="Menyuni ochish" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <div class="hero__glow hero__glow--1"></div>
+      <div class="hero__glow hero__glow--2"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__content reveal">
+          <span class="badge">💡 Bilim — eng kuchli texnika</span>
+          <h1 class="hero__title">
+            Zamonaviy <span class="grad">texnika</span> olamiga sayohat
+          </h1>
+          <p class="hero__lead">
+            Kompyuter va smartfon ichida aslida nima bor? Protsessordan tortib kameragacha —
+            har bir qurilmaning vazifasini sodda va tushunarli tilda o'rganing.
+          </p>
+          <div class="hero__btns">
+            <a href="#kompyuter" class="btn btn--primary">O'rganishni boshlash →</a>
+            <a href="#test" class="btn btn--ghost">Bilimni sinash</a>
+          </div>
+
+          <ul class="hero__stats">
+            <li><strong data-count="2">0</strong><span>Asosiy qurilma turi</span></li>
+            <li><strong data-count="10">0</strong><span>Muhim komponent</span></li>
+            <li><strong data-count="8">0</strong><span>Test savoli</span></li>
+          </ul>
+        </div>
+
+        <div class="hero__visual reveal" aria-hidden="true">
+          <div class="device device--pc">
+            <div class="device__screen">
+              <div class="screen__bar"></div>
+              <div class="screen__code">
+                <span style="width:60%"></span>
+                <span style="width:85%"></span>
+                <span style="width:45%"></span>
+                <span style="width:70%"></span>
+              </div>
+              <div class="screen__cpu">CPU 3.4 GHz</div>
+            </div>
+            <div class="device__stand"></div>
+          </div>
+          <div class="device device--phone">
+            <div class="phone__notch"></div>
+            <div class="phone__screen">
+              <span class="phone__dot"></span>
+              <span class="phone__text">5G</span>
+            </div>
+          </div>
+          <span class="float-chip float-chip--1">⚡ Tezlik</span>
+          <span class="float-chip float-chip--2">🔋 Quvvat</span>
+          <span class="float-chip float-chip--3">📶 Aloqa</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= KOMPYUTER ================= -->
+    <section class="section" id="kompyuter">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="kicker">01 — Kompyuter</span>
+          <h2 class="section__title">Kompyuter ichida nimalar bor?</h2>
+          <p class="section__text">
+            Kompyuter — bu bir nechta qurilmalardan tashkil topgan "jamoa". Har biri o'z ishini qiladi,
+            birgalikda esa sizga o'yin, video, dars va ishni taqdim etadi. Kartochkani bosib, batafsil ma'lumot oling.
+          </p>
+        </div>
+
+        <div class="cards" id="pcCards"><!-- JS to'ldiradi --></div>
+      </div>
+    </section>
+
+    <!-- ================= TELEFON ================= -->
+    <section class="section section--alt" id="telefon">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="kicker">02 — Smartfon</span>
+          <h2 class="section__title">Smartfon — cho'ntakdagi kompyuter</h2>
+          <p class="section__text">
+            Zamonaviy telefonning kuchi undagi bitta kichik chip — <strong>SoC</strong> (System on Chip) da.
+            U protsessor, grafik va aloqa modullarini bir joyga jamlaydi.
+          </p>
+        </div>
+
+        <div class="cards" id="phoneCards"><!-- JS to'ldiradi --></div>
+
+        <div class="split reveal">
+          <div class="split__text">
+            <h3>Nega smartfon kichik bo'lsa ham kuchli?</h3>
+            <p>
+              Telefon protsessori kam quvvat iste'mol qilishga moslashgan. U tezlikni emas,
+              <em>samaradorlikni</em> birinchi o'ringa qo'yadi: batareya uzoq ishlashi uchun yadrolar
+              navbatma-navbat ishlaydi (big.LITTLE arxitekturasi).
+            </p>
+            <ul class="tick-list">
+              <li>Katta yadrolar — og'ir o'yin va videolar uchun</li>
+              <li>Kichik yadrolar — kunlik ishlar uchun, kam quvvat</li>
+              <li>Neyrochip (NPU) — kamera va AI funksiyalari uchun</li>
+            </ul>
+          </div>
+
+          <div class="soc">
+            <div class="soc__grid">
+              <span class="soc__cell">CPU</span>
+              <span class="soc__cell">GPU</span>
+              <span class="soc__cell">NPU</span>
+              <span class="soc__cell">RAM</span>
+              <span class="soc__cell">5G</span>
+              <span class="soc__cell">ISP</span>
+              <span class="soc__cell soc__cell--wide">Wi-Fi · Bluetooth · GPS</span>
+            </div>
+            <p class="soc__caption">Bitta chip — ko'p funksiya</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TAQQOSLASH ================= -->
+    <section class="section" id="taqqoslash">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="kicker">03 — Taqqoslash</span>
+          <h2 class="section__title">Kompyuter yoki smartfon?</h2>
+          <p class="section__text">Ikkalasi ham hisoblaydi, lekin maqsadi va tuzilishi boshqacha.</p>
+        </div>
+
+        <div class="table-wrap reveal">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Mezon</th>
+                <th>💻 Kompyuter</th>
+                <th>📱 Smartfon</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Asosiy maqsad</td><td>Ish, o'yin, dasturlash, montaj</td><td>Aloqa, internet, kamera, kundalik ishlar</td></tr>
+              <tr><td>Protsessor</td><td>Alohida, almashtiriladi</td><td>SoC ichida, lehimlangan</td></tr>
+              <tr><td>Xotira</td><td>RAM va SSD alohida o'rnatiladi</td><td>Bitta platada, kengaytirilmaydi</td></tr>
+              <tr><td>Quvvat</td><td>Rozetkadan, 300–850 W</td><td>Batareya, 4000–6000 mA·soat</td></tr>
+              <tr><td>Yangilash</td><td>Har bir qismni almashtirish mumkin</td><td>Ko'pincha butun qurilma almashtiriladi</td></tr>
+              <tr><td>Narx oralig'i</td><td>O'rtacha qimmatroq</td><td>Arzon modeldan flagmangacha</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="tips reveal">
+          <h3 class="tips__title">🛒 Texnika sotib olishdan oldin 4 maslahat</h3>
+          <div class="tips__grid">
+            <div class="tip"><span>1</span><p><strong>Ehtiyojni aniqlang.</strong> O'yin uchun videokarta, dars uchun esa tejamkor noutbuk yetarli.</p></div>
+            <div class="tip"><span>2</span><p><strong>RAM va xotiraga qarang.</strong> Bugungi kunda kamida 8 GB RAM va 256 GB SSD tavsiya etiladi.</p></div>
+            <div class="tip"><span>3</span><p><strong>Batareyani tekshiring.</strong> Telefonda 4500 mA·soatdan yuqori batareya kunni bemalol chiqaradi.</p></div>
+            <div class="tip"><span>4</span><p><strong>Kafolatga e'tibor bering.</strong> Rasmiy kafolat — bu sizning himoyangiz.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TEST ================= -->
+    <section class="section section--alt" id="test">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="kicker">04 — Test</span>
+          <h2 class="section__title">Bilimingizni sinab ko'ring</h2>
+          <p class="section__text">8 ta savol. Har biriga bitta to'g'ri javob. Oxirida natijangizni ko'rasiz.</p>
+        </div>
+
+        <div class="quiz reveal" id="quiz">
+          <div class="quiz__top">
+            <span class="quiz__counter" id="quizCounter">Savol 1 / 8</span>
+            <div class="quiz__bar"><span id="quizBar"></span></div>
+          </div>
+
+          <h3 class="quiz__question" id="quizQuestion">Yuklanmoqda...</h3>
+          <div class="quiz__options" id="quizOptions"></div>
+
+          <div class="quiz__footer">
+            <p class="quiz__feedback" id="quizFeedback"></p>
+            <button class="btn btn--primary" id="quizNext" disabled>Keyingi savol →</button>
+          </div>
+        </div>
+
+        <div class="quiz-result" id="quizResult" hidden>
+          <div class="quiz-result__emoji" id="resultEmoji">🎉</div>
+          <h3 id="resultTitle">Ajoyib!</h3>
+          <p id="resultText"></p>
+          <div class="quiz-result__score"><span id="resultScore">0</span> / 8</div>
+          <button class="btn btn--primary" id="quizRestart">Qaytadan urinish ↻</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a href="#home" class="logo">
+          <span class="logo__mark">⚙</span>
+          <span class="logo__text">Texnika<strong>Olami</strong></span>
+        </a>
+        <p class="footer__text">Kompyuter va smartfon texnikasi haqida o'quv loyihasi.<br>HTML, CSS va JavaScript yordamida yaratilgan.</p>
+      </div>
+      <div class="footer__links">
+        <h4>Bo'limlar</h4>
+        <a href="#kompyuter">Kompyuter</a>
+        <a href="#telefon">Smartfon</a>
+        <a href="#taqqoslash">Taqqoslash</a>
+        <a href="#test">Test</a>
+      </div>
+      <div class="footer__links">
+        <h4>Loyiha haqida</h4>
+        <p>Mavzu: Zamonaviy texnika</p>
+        <p>Fan: Informatika</p>
+        <p>© <span id="year"></span> Barcha huquqlar himoyalangan</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= MODAL ================= -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal__overlay" data-close></div>
+    <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal__close" data-close aria-label="Yopish">✕</button>
+      <div class="modal__icon" id="modalIcon">💻</div>
+      <h3 class="modal__title" id="modalTitle"></h3>
+      <p class="modal__desc" id="modalDesc"></p>
+      <ul class="modal__specs" id="modalSpecs"></ul>
+    </div>
+  </div>
+
+  <button class="to-top" id="toTop" aria-label="Sahifa boshiga qaytish" title="Boshiga qaytish">↑</button>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

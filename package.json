@@ -1,0 +1,12 @@
+{
+  "name": "texnika-olami",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kompyuter va smartfon qurilmalari haqida interaktiv o'quv veb-sayti",
+  "keywords": ["texnika", "kompyuter", "smartfon", "informatika", "uzbek"],
+  "license": "MIT",
+  "scripts": {
+    "dev": "npx --yes serve . -l 3000",
+    "start": "npx --yes serve . -l 3000"
+  }
+}

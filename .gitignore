@@ -1,0 +1,17 @@
+# Bog'liqliklar
+node_modules/
+.vercel/
+.vercelignore
+
+# Tizim fayllari
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Loglar
+*.log
+npm-debug.log*
+
+# Muharrir
+.vscode/
+.idea/

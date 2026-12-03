@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://texnika-olami.vercel.app/sitemap.xml
